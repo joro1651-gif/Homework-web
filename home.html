@@ -6,27 +6,33 @@
     <title>web quiz</title>
     <style>
         * {box-sizing: border-box;}
-       body {
-background-color: #e8eeee;
+body {
+min-height: 100vh;
+margin: 0;
+padding: 40px 20px;
+background: #e8eeee;
 font-family: Arial, sans-serif;
 text-align: center;
 color: #555;
+display: grid;
+place-items: center;
 }
-.container {
-width: 680px;
-margin: 40px auto;
-padding: 10px;
-background-color: #eeeeee;
-border: 10px solid #999;
-border-radius: 25px;
+body > header,
+body > nav,
+body > main,
+body > footer {
+width: min(680px, 100%);
+background: #f2f2f2;
 }
 header {
 display: grid;
 grid-template-columns: 1fr 1fr;
 border: 2px solid #777;
+border-radius: 12px 12px 0 0;
+font-weight: bold;
 }
 header div {
-padding: 10px;
+padding: 18px 10px;
 }
 header div:first-child {
 border-right: 2px solid #777;
@@ -36,16 +42,22 @@ margin: 5px;
 }
 nav {
 border: 2px solid #777;
-padding: 10px;
-height: 50px;
+border-top: 0;
+padding: 14px 10px;
 }
 nav a {
 margin: 0 8px;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+text-decoration: underline;
 }
 nav ul {
 display: flex;
 justify-content: center;
-gap: 20px;
+flex-wrap: wrap;
+gap: 12px;
 margin: 0;
 padding: 0;
 list-style: none;
@@ -56,10 +68,13 @@ margin: 0;
 main {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
+border-left: 2px solid #777;
+border-right: 2px solid #777;
+min-height: 260px;
 }
 aside {
 padding: 15px 8px;
-border: 2px solid #777;
+border-right: 2px solid #777;
 }
 aside ul {
 text-align: left;
@@ -70,13 +85,16 @@ margin: 8px 0;
 }
 .practice-column {
 display: grid;
-grid-template-rows: repeat(4, 1fr);
-gap: 20px;
+grid-template-rows: repeat(3, 1fr);
+gap: 10px;
 }
 .practice-column div {
 border: 1px solid #777;
-padding: 15px;
+border-radius: 6px;
+padding: 12px;
 margin: 0;
+display: grid;
+place-items: center;
 }
 article {
 display: flex;
@@ -101,10 +119,37 @@ color: #555;
 footer {
 display: grid;
 grid-template-columns: repeat(3, 1fr);
+border: 2px solid #777;
+border-radius: 0 0 12px 12px;
 }
 footer div {
-border: 2px solid #777;
 padding: 20px 5px;
+border-right: 2px solid #777;
+}
+footer div:last-child {
+border-right: 0;
+}
+
+@media (max-width: 600px) {
+body {
+padding: 20px 10px;
+}
+main,
+header,
+footer {
+grid-template-columns: 1fr;
+}
+header div:first-child,
+aside,
+footer div {
+border-right: 0;
+border-bottom: 2px solid #777;
+}
+header div:last-child,
+aside:last-child,
+footer div:last-child {
+border-bottom: 0;
+}
 }
     </style>
 </head>
