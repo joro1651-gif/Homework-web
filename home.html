@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>web quiz</title>
+    <style>
+        * {box-sizing: border-box;}
+       body {
+background-color: #e8eeee;
+font-family: Arial, sans-serif;
+text-align: center;
+color: #555;
+}
+.container {
+width: 680px;
+margin: 40px auto;
+padding: 10px;
+background-color: #eeeeee;
+border: 10px solid #999;
+border-radius: 25px;
+}
+header {
+display: grid;
+grid-template-columns: 1fr 1fr;
+border: 2px solid #777;
+}
+header div {
+padding: 10px;
+}
+header div:first-child {
+border-right: 2px solid #777;
+}
+h2, h3, p {
+margin: 5px;
+}
+nav {
+border: 2px solid #777;
+padding: 10px;
+height: 50px;
+}
+nav a {
+margin: 0 8px;
+}
+main {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+}
+aside {
+padding: 15px 8px;
+border: 2px solid #777;
+}
+aside ul {
+text-align: left;
+padding-left: 20px;
+}
+aside li {
+margin: 8px 0;
+}
+.practice-column {
+display: grid;
+grid-template-rows: repeat(4, 1fr);
+gap: 20px;
+}
+.practice-column div {
+border: 1px solid #777;
+padding: 15px;
+margin: 0;
+}
+article {
+display: flex;
+flex-direction: column;
+}
+section {
+border: 2px solid #777;
+padding: 15px 8px;
+flex: 1;
+}
+section p {
+line-height: 1.5;
+}
+section ol {
+text-align: left;
+padding-left: 35px;
+}
+a {
+color: #555;
+}
+
+footer {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+}
+footer div {
+border: 2px solid #777;
+padding: 20px 5px;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div>Web</div>
+        <div>body design studio</div>
+    </header>
+    <nav>nav
+<dl>
+    <dt><a href="home"></a></dt>
+    <dt><a href="contects"></a></dt>
+    <dt><a href="supoort"></a></dt>
+</dl>
+    </nav>
+    <main>
+        <aside>
+            <p>Page office - hello my name is vathanak</p>
+        </aside>
+        <aside class="practice-column">
+            <div>
+                <h3>Practice</h3>
+            </div>
+            <div>
+                <p>make header</p>
+            </div>
+            <div>
+                <p>make header</p>
+            </div>
+        </aside>
+        <aside>
+            <h3>Check</h3>
+            <p>the footer repeat the same</p>
+        </aside>
+    </main>
+    <footer>
+        <div>Web design</div>
+        <div>Studio</div>
+        <div>Footer</div>
+    </footer>
+</body>
+</html>
